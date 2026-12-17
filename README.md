@@ -803,6 +803,27 @@ time and space complexity for DSA problems.
 If this repository helps you practice Java, consider giving it a **star
 ⭐** and sharing it with other learners.
 
+
+## 👨‍💻 Contributor
+
+### Gopi Kumar
+
+**Software Engineering | App Developer | Cybersecurity Enthusiast**
+
+Passionate about software development, mobile application development, and cybersecurity. Interested in building secure, scalable, and user-friendly applications while continuously exploring new technologies.
+
+- 💻 Software Engineering
+- 📱 App Development
+- 🔐 Cybersecurity & Ethical Hacking
+- 🚀 Continuous Learning & Development
+
+### Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gopi%20Kumar-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gopi-kumar-612a2b294/)
+
+---
+⭐ If you find this repository helpful, don't forget to star it!
+
 **Keep learning, keep coding, and build something useful every day!**
 
 ------------------------------------------------------------------------
